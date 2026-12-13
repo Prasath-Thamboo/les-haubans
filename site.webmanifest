@@ -1,0 +1,14 @@
+{
+  "name": "Les Haubans — Bistrot de marée",
+  "short_name": "Les Haubans",
+  "lang": "fr",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#FBF8F2",
+  "theme_color": "#FBF8F2",
+  "icons": [
+    { "src": "assets/img/favicon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "assets/img/icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "assets/img/icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}
